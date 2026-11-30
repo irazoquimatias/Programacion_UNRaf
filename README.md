@@ -9,9 +9,9 @@ En este repositorio encontrará el material para la cursada de Programación de 
 
 ## Próxima clase de consulta (virtual):
 
-   📆 Miercoles 25/11
+   📆 Martes 01/12
    
-   🕓 16:00 a 17:00
+   🕓 A partir de las 16:00
     
    🔗 https://meet.google.com/eyq-rbhy-wxf
 
